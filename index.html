@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slide & Shine</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Hero Split -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Slide & Shine</h1>
+      <p>Book your mobile car wash in seconds</p>
+      <a href="#booking" class="btn">Get Started</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/OIP (25).webp" alt="Clean car" />
+    </div>
+  </section>
+
+  <!-- Services Horizontal -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="service-row">
+      <div class="service-card">
+        <span>🧼</span>
+        <h3>Basic</h3>
+        <p>Exterior wash & dry</p>
+        <strong>R120</strong>
+      </div>
+      <div class="service-card">
+        <span>🚗</span>
+        <h3>Deluxe</h3>
+        <p>Exterior + interior clean</p>
+        <strong>R200</strong>
+      </div>
+      <div class="service-card">
+        <span>✨</span>
+        <h3>Detail</h3>
+        <p>Full polish & wax</p>
+        <strong>R350</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Bar -->
+  <section id="booking" class="booking">
+    <form id="bookingForm">
+      <select required>
+        <option value="">Package</option>
+        <option>Basic</option>
+        <option>Deluxe</option>
+        <option>Detail</option>
+      </select>
+      <input type="date" required />
+      <input type="time" required />
+      <input type="text" placeholder="Address" required />
+      <button type="submit">Book</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Slide & Shine</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
